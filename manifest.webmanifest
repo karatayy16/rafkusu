@@ -1,0 +1,58 @@
+{
+ "id": "./",
+ "name": "Rafkuşu, Bursa market fiyatları",
+ "short_name": "Rafkuşu",
+ "description": "Bursa'da ilçene göre market fiyatlarını karşılaştır.",
+ "lang": "tr",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#17493f",
+ "theme_color": "#17493f",
+ "categories": [
+  "shopping",
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "ikon/192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "ikon/512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "ikon/maske-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Favorilerim",
+   "url": "./?t=fav",
+   "icons": [
+    {
+     "src": "ikon/192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Alışveriş listem",
+   "url": "./?t=liste",
+   "icons": [
+    {
+     "src": "ikon/192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
